@@ -25,6 +25,12 @@ Encoder-decoder models also called `sequence-to-sequence` models
 
 At each stage, the attention layers of the encoder can access all the words in the initial sentence, whereas the attention layers of the decoder can only access the words positioned before a given word in the input.
 
+Representatives of this family of models include:
+
+BART
+mBART
+Marian
+T5
 
 ## Core comparison
 
