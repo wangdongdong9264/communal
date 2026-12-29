@@ -40,7 +40,17 @@ It is essential for Large Language Models (LLMs) to address complex problems and
 
 ## how to training
 
+### Pretrainning corpora
 
+Major pretraining corpora include `Common Crawl`, `C4`, `The Pile`, `WebText/OpenWebText`, `FineWeb`, `FineWeb2`, `Dolma`, `RedPajama`, and `ROOTS`.
+
+### Supervised Fine-Tuning (SFT)
+
+It is a method of adapting a pre-trained language model using a smaller dataset containing labeled examples.
+
+### Reinforcement learning from human feedback (RLHF)
+
+It is a technique to align an intelligent agent with human preferences.
 
 ## use cases
 
@@ -71,3 +81,9 @@ It is essential for Large Language Models (LLMs) to address complex problems and
 [LLM Reasoners](https://arxiv.org/abs/2404.05221)
 
 [Challenges, Limitations, Solutions, and Future Directions](https://www.mdpi.com/2076-3417/15/14/8103)
+
+[Common Corpus](https://arxiv.org/html/2506.01732v1)
+
+[Supervised Fine-Tuning](https://www.geeksforgeeks.org/artificial-intelligence/supervised-fine-tuning-sft-for-llms/)
+
+[wikipedia RLHF](https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback)
